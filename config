@@ -1,0 +1,100 @@
+[global_config]
+  suppress_multiple_term_dialog = True
+[keybindings]
+  new_tab = <Primary>n
+  go_next = <Primary><Shift>KP_Insert
+  new_window = <Primary><Shift>n
+[profiles]
+  [[default]]
+    cursor_shape = ibeam
+    cursor_color = "#aaaaaa"
+[layouts]
+  [[default]]
+    [[[window0]]]
+      type = Window
+      parent = ""
+    [[[child1]]]
+      type = Terminal
+      parent = window0
+  [[five]]
+    [[[child0]]]
+      type = Window
+      parent = ""
+      order = 0
+      position = 0:0
+      maximised = True
+      fullscreen = False
+      size = 1920, 949
+      title = emdad@emdad-pc: ~
+      last_active_term = d381e99d-3e83-41bc-b0d0-efeb7565dae4
+      last_active_window = True
+
+    [[[child1]]]
+      type = VPaned
+      parent = child0
+      order = 0
+      position = 472
+      ratio = 0.5
+
+    [[[child2]]]
+      type = HPaned
+      parent = child1
+      order = 0
+      position = 958
+      ratio = 0.5002610966057441
+
+    [[[terminal3]]]
+      type = Terminal
+      parent = child2
+      order = 0
+      profile = default
+      uuid = d381e99d-3e83-41bc-b0d0-efeb7565dae4
+      command = bash -i ~/code/script/start_backend.sh
+
+    [[[terminal4]]]
+      type = Terminal
+      parent = child2
+      order = 1
+      profile = default
+      uuid = c021f67d-5b81-4b9f-86bb-d7d9890eb89d
+      command = bash -i
+
+    [[[child5]]]
+      type = HPaned
+      parent = child1
+      order = 1
+      position = 616
+      ratio = 0.3216710182767624
+
+    [[[terminal6]]]
+      type = Terminal
+      parent = child5
+      order = 0
+      profile = default
+      uuid = cbe3249b-53d7-43d8-a036-6c3e0f1f5999
+      command = bash -i ~/code/script/start_authenticator.sh
+
+    [[[child7]]]
+      type = HPaned
+      parent = child5
+      order = 1
+      position = 666
+      ratio = 0.5146831530139103
+
+    [[[terminal8]]]
+      type = Terminal
+      parent = child7
+      order = 0
+      profile = default
+      uuid = 9380936d-2076-45ad-814e-3b4e029566dd
+      command = bash -i ~/code/script/start_web_app.sh
+
+
+    [[[terminal9]]]
+      type = Terminal
+      parent = child7
+      order = 1
+      profile = default
+      uuid = 3084a1fa-7529-4e82-80cb-4d0b84c815e7
+      command = bash -i
+[plugins]
