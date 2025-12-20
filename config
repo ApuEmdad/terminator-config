@@ -16,7 +16,9 @@
     [[[child1]]]
       type = Terminal
       parent = window0
-  [[five]]
+
+
+  [[prism-web]]
     [[[child0]]]
       type = Window
       parent = ""
@@ -26,22 +28,21 @@
       fullscreen = False
       size = 1920, 949
       title = emdad@emdad-pc: ~
-      last_active_term = d381e99d-3e83-41bc-b0d0-efeb7565dae4
       last_active_window = True
 
     [[[child1]]]
       type = VPaned
       parent = child0
       order = 0
-      position = 472
+      position = 475
       ratio = 0.5
 
     [[[child2]]]
       type = HPaned
       parent = child1
       order = 0
-      position = 958
-      ratio = 0.5002610966057441
+      position = 960
+      ratio = 0.5
 
     [[[terminal3]]]
       type = Terminal
@@ -57,14 +58,14 @@
       order = 1
       profile = default
       uuid = c021f67d-5b81-4b9f-86bb-d7d9890eb89d
-      command = bash -i
+      command = bash -i ~/code/script/docker_prism_redis.sh
 
     [[[child5]]]
       type = HPaned
       parent = child1
       order = 1
-      position = 616
-      ratio = 0.3216710182767624
+      position = 960
+      ratio = 0.5
 
     [[[terminal6]]]
       type = Terminal
@@ -74,27 +75,80 @@
       uuid = cbe3249b-53d7-43d8-a036-6c3e0f1f5999
       command = bash -i ~/code/script/start_authenticator.sh
 
-    [[[child7]]]
-      type = HPaned
-      parent = child5
-      order = 1
-      position = 666
-      ratio = 0.5146831530139103
-
     [[[terminal8]]]
       type = Terminal
-      parent = child7
-      order = 0
+      parent = child5
+      order = 1
       profile = default
       uuid = 9380936d-2076-45ad-814e-3b4e029566dd
       command = bash -i ~/code/script/start_web_app.sh
 
 
-    [[[terminal9]]]
+  [[lumen]]
+    [[[child0]]]
+      type = Window
+      parent = ""
+      order = 0
+      position = 0:0
+      maximised = True
+      fullscreen = False
+      size = 1920, 949
+      title = emdad@emdad-pc: ~
+      last_active_window = True
+
+    [[[child1]]]
+      type = VPaned
+      parent = child0
+      order = 0
+      position = 475
+      ratio = 0.5
+
+    [[[child2]]]
+      type = HPaned
+      parent = child1
+      order = 0
+      position = 960
+      ratio = 0.5
+
+    [[[terminal3]]]
       type = Terminal
-      parent = child7
+      parent = child2
+      order = 0
+      profile = default
+      uuid = d381e99d-3e83-41bc-b0d0-efeb7565dae4
+      command = bash -i ~/code/script/start_lumen_backend.sh
+
+    [[[terminal4]]]
+      type = Terminal
+      parent = child2
       order = 1
       profile = default
-      uuid = 3084a1fa-7529-4e82-80cb-4d0b84c815e7
-      command = bash -i
+      uuid = c021f67d-5b81-4b9f-86bb-d7d9890eb89d
+      command = bash -i ~/code/script/docker_prism_redis.sh
+
+    [[[child5]]]
+      type = HPaned
+      parent = child1
+      order = 1
+      position = 960
+      ratio = 0.5
+
+    [[[terminal6]]]
+      type = Terminal
+      parent = child5
+      order = 0
+      profile = default
+      uuid = cbe3249b-53d7-43d8-a036-6c3e0f1f5999
+      command = bash -i ~/code/script/start_authenticator.sh
+
+    [[[terminal8]]]
+      type = Terminal
+      parent = child5
+      order = 1
+      profile = default
+      uuid = 9380936d-2076-45ad-814e-3b4e029566dd
+      command = bash -i ~/code/script/start_lumen_web_app.sh
+
+
+
 [plugins]
